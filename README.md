@@ -1,12 +1,12 @@
-#### *Superstore Sales Analysis Dashboard*
+# Superstore Sales Analysis Dashboard
 
 ##### 
 
-###### *This project analyzes Superstore sales data using Microsoft Excel.*
+### *This project analyzes Superstore sales data using Microsoft Excel.*
 
 ###### 
 
-###### ***Tools Used***
+# Tools Used
 
 ###### 
 
@@ -17,7 +17,7 @@
 
 
 
-###### ***Analysis Performed***
+# Analysis Performed
 
 ###### 
 
@@ -28,7 +28,7 @@
 
 
 
-###### ***Key Insights***
+# Key Insights
 
 
 
@@ -42,5 +42,5 @@
 
 *Created By*
 
-***Fiza Alam***<i>.</i>
+Fiza Alam<i>.</i>
 
